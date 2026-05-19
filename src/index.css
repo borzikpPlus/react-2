@@ -1,0 +1,38 @@
+body {
+  margin: 0;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+.card {
+  padding: 20px;
+  margin: 15px 0;
+  border-radius: 8px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.players {
+  list-style: none;
+  padding: 0;
+}
+
+.players li {
+  padding: 8px;
+  margin: 4px 0;
+  border-radius: 4px;
+}
+
+.emblem {
+  font-size: 60px;
+  text-align: center;
+}
